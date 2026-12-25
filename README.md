@@ -4,6 +4,11 @@
 
 仓库里没有任何人的账号和密码。采集程序的 `jince_ai_scraper/config.json` 里手机号和密码是空的，下载后填你自己的锦策账号。
 
+## 联系作者
+
+- GitHub：https://github.com/yiliu166
+- 使用问题：在本仓库提 Issue，https://github.com/yiliu166/ai-youxuan-kanban/issues
+
 ## 文件
 
 | 文件 | 放到哪里 | 作用 |
