@@ -7,6 +7,7 @@
 ## 联系作者
 
 - GitHub：https://github.com/yiliu166
+- 微信：qscl16
 - 使用问题：在本仓库提 Issue，https://github.com/yiliu166/ai-youxuan-kanban/issues
 
 ## 文件
