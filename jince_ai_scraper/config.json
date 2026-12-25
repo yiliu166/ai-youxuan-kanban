@@ -1,0 +1,9 @@
+{
+  "phone": "",
+  "password": "",
+  "output_dir": "",
+  "headless": false,
+  "manual_login_timeout_sec": 180,
+  "login_url": "https://one.zhqh.com.cn/apps/corepage/#/login?needToken=1&redirect=https%3A%2F%2Fbbs.zhqh.com.cn%2Fbbs%2F%23%2Fviews%2Fforum&theme=dark&logout=1",
+  "radar_url": "https://bbs.zhqh.com.cn/bbs/#/cai3"
+}

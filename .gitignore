@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+jince_ai_scraper/chrome_profile/
+jince_ai_scraper/logs/*
+!jince_ai_scraper/logs/.gitkeep
+jince_ai_scraper/python/
+*.log
