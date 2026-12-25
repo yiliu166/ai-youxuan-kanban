@@ -12,7 +12,7 @@
 
 https://github.com/yiliu166/ai-youxuan-kanban/releases/latest
 
-下载 `AI优选策略看板.zip`，解压就能用。不用自己一个文件一个文件地找。
+下载 `ai-youxuan-kanban.zip`，解压就能用。不用自己一个文件一个文件地找。
 
 ## 界面长这样
 
